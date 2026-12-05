@@ -4,6 +4,7 @@
 *.tfstate.*
 tfplan
 *.pem
-.tfvars
+*.tfvars
 crash.log
-crash.*.log.terraform.tfstate.lock.info
+crash.*.log
+.terraform.tfstate.lock.info

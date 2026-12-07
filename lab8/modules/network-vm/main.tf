@@ -91,4 +91,9 @@ resource "azurerm_linux_virtual_machine" "vm" {
     sku = "22_04-lts-gen2"
     version = "latest"
   }
+
+  admin_ssh_key {
+    username = "azureuser"
+    public_key = tls_private_key.ssh.public_key_openssh
+  }
 }

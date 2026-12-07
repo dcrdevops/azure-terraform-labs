@@ -1,8 +1,3 @@
-moved {
-  from = module.base_infra
-  to = module.base_infra_vm
-}
-
 module "base_infra_vm" {
   source = "../modules/network-vm"
 

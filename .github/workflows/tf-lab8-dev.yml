@@ -4,8 +4,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "lab8/**"
-      - ".github/workflows/tf-lab8.yml"
+      - "lab8/dev/**"
+      - "lab8/modules/**"
+      - ".github/workflows/tf-lab8-dev.yml"
   workflow_dispatch:
 
 permissions:
